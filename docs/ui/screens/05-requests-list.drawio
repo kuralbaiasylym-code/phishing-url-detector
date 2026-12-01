@@ -1,0 +1,220 @@
+<mxfile host="app.diagrams.net" pages="7">
+  <diagram id="C4QmDpoUbA9RUGhXbveK" name="Страница-1">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#1E40AF;fontStyle=1;" value="01. Кіру экраны&#xa;(Талап: T1)" vertex="1">
+          <mxGeometry height="60" width="180" x="550" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#1E40AF;fontStyle=1;" value="02. Басты бет: Аналитика кабинеті&#xa;(Талап: T1, T6)" vertex="1">
+          <mxGeometry height="60" width="280" x="500" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#1E40AF;fontStyle=1;" value="03. URL тексеру формасы&#xa;(Талап: T2, T3, T4)" vertex="1">
+          <mxGeometry height="60" width="220" x="260" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DC2626;strokeColor=#991B1B;fontColor=#FFFFFF;fontStyle=1;" value="04. Қате хабарламасы: Sequence alt&#xa;(Талап: T3)" vertex="1">
+          <mxGeometry height="60" width="220" x="260" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#1E40AF;fontStyle=1;" value="05. Тексеру тарихы және ЖИ болжамы&#xa;(Талап: T4, T5, T6)" vertex="1">
+          <mxGeometry height="60" width="220" x="530" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#1E40AF;fontStyle=1;" value="06. Қара тізім және Профиль&#xa;(Талап: T7, T8)" vertex="1">
+          <mxGeometry height="60" width="220" x="780" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="n1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="n2" value="«Кіру» батырмасы">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="n1" value="«Шығу» батырмасы">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="n3" value="«URL тексеру» батырмасы">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="n3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="n4" value="«Жіберу» (қате болса / alt)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="n4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="n3" value="«Түзетуге қайту» батырмасы">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="n3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="n5" value="«Жіберу» (деректер дұрыс)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="n2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="n6" value="«Профиль» батырмасы">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="4hQXnvL6bKKPECuYRFSj" name="Страница-2">
+    <mxGraphModel dx="1030" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#64748B;" value="" vertex="1">
+          <mxGeometry height="700" width="430" x="200" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=13;" value="01. Жүйеге кіру экраны (Талап: T1)" vertex="1">
+          <mxGeometry height="30" width="330" x="250" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E40AF;fontColor=#FFFFFF;fontStyle=1;" value="PhishGuard ML — Жүйеге кіру" vertex="1">
+          <mxGeometry height="50" width="350" x="240" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;" value="iin (VARCHAR): 040512600123" vertex="1">
+          <mxGeometry height="50" width="350" x="240" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;" value="email (VARCHAR): kuralbai@aues.kz" vertex="1">
+          <mxGeometry height="50" width="350" x="240" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;" value="role (Тізім): Қонақ / Талдаушы / Әкімші ▼" vertex="1">
+          <mxGeometry height="50" width="350" x="240" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="btn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E40AF;fontColor=#FFFFFF;fontStyle=1;" value="[ Кіру ]" vertex="1">
+          <mxGeometry height="40" width="150" x="340" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="back" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;" value="← Қонақ режиміне қайту" vertex="1">
+          <mxGeometry height="40" width="250" x="290" y="640" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="rfWvxlmb02vZfJbvO873" name="Страница-3">
+    <mxGraphModel dx="1030" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#64748B;" value="" vertex="1">
+          <mxGeometry height="750" width="430" x="200" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=12;" value="02. Басты бет — Аналитика кабинеті (Талап: T1, T6)" vertex="1">
+          <mxGeometry height="30" width="390" x="220" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E40AF;fontColor=#FFFFFF;fontStyle=1;" value="Қош келдіңіз, Құралбай Асылым! | ← Шығу" vertex="1">
+          <mxGeometry height="50" width="370" x="230" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="alert" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#16A34A;fontColor=#FFFFFF;fontStyle=1;" value="Хабарлама (T6): Соңғы тексерілген URL — PHISHING [98.4% қауіп]" vertex="1">
+          <mxGeometry height="50" width="370" x="230" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="card" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=11;" value="url_checks #101 (url_checks): egov-kz-verify.top • Статус: Phishing • Тексерілген күні: 2026-12-01" vertex="1">
+          <mxGeometry height="60" width="370" x="230" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="btn1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E40AF;fontColor=#FFFFFF;fontStyle=1;" value="[ + Жаңа URL тексеру сұранысы (T2) ]" vertex="1">
+          <mxGeometry height="50" width="330" x="250" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="btn2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;" value="[ Тексеру тарихы және ЖИ болжамы (T4, T5) ]" vertex="1">
+          <mxGeometry height="50" width="330" x="250" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="btn3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;" value="[ Қара тізім және Профиль (T7, T8) ]" vertex="1">
+          <mxGeometry height="50" width="330" x="250" y="560" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="20Af2YGyBFMx8twgBboZ" name="Страница-4">
+    <mxGraphModel dx="1030" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#64748B;" value="" vertex="1">
+          <mxGeometry height="780" width="430" x="200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=11;" value="03. URL тексеру формасы — Sequence (Талап: T2, T3, T4)" vertex="1">
+          <mxGeometry height="30" width="410" x="210" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="top" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E40AF;fontColor=#FFFFFF;fontStyle=1;" value="Жаңа URL тексеруді бастау | ← Басты бетке" vertex="1">
+          <mxGeometry height="45" width="370" x="230" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=11;" value="url_id (Тізім / FK): URL #101 — egov-kz-verify.top ▼" vertex="1">
+          <mxGeometry height="45" width="370" x="230" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=11;" value="source_type (Тізім): SMS / WhatsApp хабарлама ▼" vertex="1">
+          <mxGeometry height="45" width="370" x="230" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=11;" value="original_url (Мәтін): https://egov-kz-verify.top/auth" vertex="1">
+          <mxGeometry height="45" width="370" x="230" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=11;" value="notes (Мәтін): Күдікті домен, ресми портал емес" vertex="1">
+          <mxGeometry height="45" width="370" x="230" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=11;" value="check_date (Күн таңдағыш / DATE): 2026-12-01 [ 📅 ]" vertex="1">
+          <mxGeometry height="45" width="370" x="230" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="btn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E40AF;fontColor=#FFFFFF;fontStyle=1;" value="[ ML арқылы тексеруді бастау ]" vertex="1">
+          <mxGeometry height="45" width="330" x="250" y="580" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="9phYDETqaX9YYGMh6Vq-" name="Страница-5">
+    <mxGraphModel dx="1030" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#64748B;" value="" vertex="1">
+          <mxGeometry height="780" width="430" x="200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=11;" value="04. Деректерді тексеру қатесі — Sequence alt (Талап: T3)" vertex="1">
+          <mxGeometry height="30" width="410" x="210" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="top" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E40AF;fontColor=#FFFFFF;fontStyle=1;" value="URL тексеру нәтижесі | ← Басты бетке" vertex="1">
+          <mxGeometry height="45" width="370" x="230" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="err1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DC2626;fontColor=#FFFFFF;fontStyle=1;fontSize=11;" value="ҚАТЕ: URL сақталмады! Төмендегі 2 өрісті түзетіп қайта жіберіңіз." vertex="1">
+          <mxGeometry height="50" width="370" x="230" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="err2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DC2626;fontColor=#FFFFFF;fontSize=10;" value="1-өріс (original_url — қате формат): URL http:// немесе https:// префиксінен басталуы тиіс." vertex="1">
+          <mxGeometry height="60" width="370" x="230" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="err3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DC2626;fontColor=#FFFFFF;fontSize=10;" value="2-өріс (source_type — бос өріс): Сілтеме көзін (Email, SMS, Браузер) таңдаңыз." vertex="1">
+          <mxGeometry height="60" width="370" x="230" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="btn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E40AF;fontColor=#FFFFFF;fontStyle=1;" value="[ Өрістерді түзетіп қайта жіберу ]" vertex="1">
+          <mxGeometry height="45" width="330" x="250" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="back" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;" value="← URL тексеру формасына оралу | ← Басты бетке" vertex="1">
+          <mxGeometry height="45" width="330" x="250" y="530" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="qBVscRvJmWElq4JK9P14" name="Страница-6">
+    <mxGraphModel dx="1030" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#64748B;" value="" vertex="1">
+          <mxGeometry height="780" width="430" x="200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=11;" value="05. Тексеру тарихы — INSERT деректері (Талап: T4, T5, T6)" vertex="1">
+          <mxGeometry height="30" width="410" x="210" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="top" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E40AF;fontColor=#FFFFFF;fontStyle=1;fontSize=11;" value="Тексерілген сілтемелер мен ЖИ болжамдары | ← Басты бетке" vertex="1">
+          <mxGeometry height="45" width="370" x="230" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="filter" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=10;" value="Сүзгі: [ Барлығы (4) ] [ safe ] [ suspicious ] [ phishing ]" vertex="1">
+          <mxGeometry height="40" width="370" x="230" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="item1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DC2626;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" value="1. egov-kz-verify.top | SMS | phishing | Жоғары (98.4%)" vertex="1">
+          <mxGeometry height="50" width="370" x="230" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="item2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D97706;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" value="2. bit.ly/3xPromo | WhatsApp | suspicious | Орташа (62.1%)" vertex="1">
+          <mxGeometry height="50" width="370" x="230" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="item3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#16A34A;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" value="3. astanait.edu.kz | Браузер | safe | Төмен (2.1%)" vertex="1">
+          <mxGeometry height="50" width="370" x="230" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="item4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DC2626;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" value="4. halyk-bank-bonus.xyz | Email | phishing | Жоғары (96.7%)" vertex="1">
+          <mxGeometry height="50" width="370" x="230" y="420" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="-Fbj9bu6puneQXGjq5au" name="Страница-7">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

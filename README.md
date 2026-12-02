@@ -60,3 +60,6 @@
 | `05-requests-list` | T4, T5, T6 | `url_checks` , `detection_results` , `blacklist` | `original_url` , `status` , `risk_score` , `risk_level` |
 | `06-analytics-profile` | T7, T8 | `url_checks` , `users` | `status` , `full_name` , `iin` , `email` , `role` |
 
+ui-design
+- **T7 (Navigation & Flow):** Ensure seamless transition between all system screens, including dedicated back buttons (`←`) on secondary screens (such as `05-requests-list` and `06-analytics-profile`).
+- **T8 (Verdict Consistency & Data Integrity):** Standardize all detection verdicts strictly to `legitimate` and `phishing`, aligning UI tables with database schemas (`schema.sql`).

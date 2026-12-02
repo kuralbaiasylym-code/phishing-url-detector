@@ -1,11 +1,9 @@
-
 # Фишингтік URL-сілтемелерді анықтау жүйесі (Phishing URL Detector)
 
-Машиналық оқыту алгоритмдері мен жүйелік талдау негізінде веб-сілтемелердегі фишингтік шабуылдарды автоматты түрде анықтайтын және талдайтын интеллектуалды веб-қосымша. Жүйе күмәнді сілтемелерді тексереді, қауіп деңгейін болжайды және пайдаланушылар мен талдаушыларға есеп береді.
+Машиналық оқыту алгоритмдерін қолдана отырып, веб-сілтемелер мен электрондық хаттардағы фишингтік шабуылдарды автоматты түрде анықтайтын және талдайтын веб-қосымша.
 
 ## Пайдаланушылар
 - Пайдаланушы (User)
-- Талдаушы (Analyst)
 - Жүйе әкімшісі (Admin)
 
 ## Талаптар
@@ -16,50 +14,34 @@
 5. Тіркелген пайдаланушы өзінің бұрын тексерген сілтемелер тарихын жеке кабинетінде қарай алады.
 6. Жүйе әкімшісі пайдаланушылар жіберген сілтемелерді тексеріп, деректер базасын жаңартады және ML моделін баптайды.
 
-## Құжаттама
-- [Activity: URL тексеру](docs/analysis/activity-check-url.png)
-- [Sequence: URL тексеру](docs/analysis/sequence-check-url.png)
-- [DFD: контекстік диаграмма](docs/analysis/dfd-context.png) ([drawio](docs/analysis/dfd-context.drawio))
-- [DFD: 0-деңгейлі диаграмма](docs/analysis/dfd-level0.png) ([drawio](docs/analysis/dfd-level0.drawio))
-- [DFD: 1-деңгейлі диаграмма](docs/analysis/dfd-level1.png) ([drawio](docs/analysis/dfd-level1.png))
-- [ERD: деректер қорының моделі](docs/database/erd.png) ([drawio](docs/database/erd.drawio))
-- [SQL: деректер қорының схемасы және INSERT](docs/database/schema.sql)
-- [SQL: сұраныстар JOIN және GROUP BY](docs/database/queries.sql)
-- [SQL: сұраныстар нәтижесі](docs/database/query-results.png)
+## Құжаттама (12–13 апта)
+- [Activity диаграммасы: URL тексеру](docs/analysis/activity-check-url.png)
+- [Sequence диаграммасы: URL тексеру](docs/analysis/sequence-check-url.png)
+- [Контекстік DFD диаграммасы](docs/analysis/dfd-context.png)
+- [0-деңгей DFD диаграммасы](docs/analysis/dfd-level0.png)
+- [1-деңгей DFD диаграммасы](docs/analysis/dfd-level1.png)
+- [ERD диаграммасы](docs/database/erd.png)
+- [База схемасы және INSERT](docs/database/schema.sql)
+- [SQL сұраныстары (JOIN және GROUP BY)](docs/database/queries.sql)
+- [SQL сұраныстарының нәтижесі](docs/database/query-results.png)
 
-## Интерфейс
+## Пайдаланушы интерфейсі (UI - 14 апта)
 
-### Навигация және экран макеттері
-- [Навигация диаграммасы](docs/ui/navigation.png) ([drawio](docs/ui/navigation.drawio))
-- [01. Кіру экраны](docs/ui/screens/01-login.png) ([drawio](docs/ui/screens/01-login.drawio))
-- [02. Басты бет (Аналитика кабинеті)](docs/ui/screens/02-home.png) ([drawio](docs/ui/screens/02-home.drawio))
-- [03. URL тексеру формасы (Sequence)](docs/ui/screens/03-request-form.png) ([drawio](docs/ui/screens/03-request-form.drawio))
-- [04. Қате хабарламасы (Sequence alt)](docs/ui/screens/04-error-state.png) ([drawio](docs/ui/screens/04-error-state.drawio))
-- [05. Өтінімдер тізімі және ЖИ тәуекел бағасы](docs/ui/screens/05-requests-list.png) ([drawio](docs/ui/screens/05-requests-list.drawio))
-- [06. Аналитикалық есеп және профиль](docs/ui/screens/06-analytics-profile.png) ([drawio](docs/ui/screens/06-analytics-profile.drawio))
-- [Интерфейсті бағалау есебі](docs/ui/evaluation.md)
+- [Навигация диаграммасы](docs/ui/navigation.png)
 
-### Түстер палитрасы және `status` мәндерінің түстер кестесі
-
-| Түс атауы | HEX коды | Қолданылу мақсаты / `schema.sql` `status` мәні |
-| :--- | :--- | :--- |
-| Көк (Primary) | `#1E40AF` | Негізгі әрекет батырмалары мен экран тақырыптары |
-| Бейтарап сұр-ақ | `#F8FAFC` | Фон, енгізу өрістері және ақпараттық карточкалар |
-| Сары (Warning) | `#D97706` | `url_checks.status = 'suspicious'` (Күдікті сілтеме) |
-| Жасыл (Success) | `#16A34A` | `url_checks.status = 'safe'` (Қауіпсіз сілтеме) |
-| Қызыл (Danger) | `#DC2626` | `url_checks.status = 'phishing'` (Бұғатталған фишинг) |
-
-### Экрандар, талаптар және деректер қорының сәйкестік кестесі
-
-| Экран | Талап (README) | Кесте ( `schema.sql` ) | Бағандар |
+### Экрандар мен талаптар сәйкестігі
+| Экран атауы | README талабы | Кесте / Деректер көзі (schema.sql / INSERT) | Макет файлы |
 | :--- | :--- | :--- | :--- |
-| `01-login` | T1 | `users` | `iin` , `email` , `role` |
-| `02-home` | T1, T6 | `users` , `url_checks` | `original_url` , `source_type` , `status` , `check_date` |
-| `03-request-form` | T2, T3, T4 | `url_checks` , `detection_results` | `url_id` , `source_type` , `original_url` , `notes` , `check_date` |
-| `04-error-state` | T3 | `url_checks` , `users` | `original_url` , `source_type` |
-| `05-requests-list` | T4, T5, T6 | `url_checks` , `detection_results` , `blacklist` | `original_url` , `status` , `risk_score` , `risk_level` |
-| `06-analytics-profile` | T7, T8 | `url_checks` , `users` | `status` , `full_name` , `iin` , `email` , `role` |
+| **01. Кіру (Login)** | Т1, Т5 | `users` кестесі | [01-login.png](docs/ui/screens/01-login.png) |
+| **02. Басты бет (Home)** | Т1, Т2 | Дипломдық жоба беті | [02-home.png](docs/ui/screens/02-home.png) |
+| **03. URL тексеру формасы** | Т2, Т3 | `requests` (url, status) | [03-request-form.png](docs/ui/screens/03-request-form.png) |
+| **04. Қате экраны (Error State)**| Т3, Т4 | Форманы тексеру (Validation) | [04-error-state.png](docs/ui/screens/04-error-state.png) |
+| **05. Тексерулер тізімі** | Т5 | 13-апта INSERT деректері | [05-requests-list.png](docs/ui/screens/05-requests-list.png) |
+| **06. Профиль және аналитика** | Т5, Т6 | `admin` / `user` статикасы | [06-analytics-profile.png](docs/ui/screens/06-analytics-profile.png) |
 
-ui-design
-- **T7 (Navigation & Flow):** Ensure seamless transition between all system screens, including dedicated back buttons (`←`) on secondary screens (such as `05-requests-list` and `06-analytics-profile`).
-- **T8 (Verdict Consistency & Data Integrity):** Standardize all detection verdicts strictly to `legitimate` and `phishing`, aligning UI tables with database schemas (`schema.sql`).
+### Интерфейс түстері және Status мәндері
+Жүйеде 4-5 негізгі түс қолданылады және `schema.sql` ішіндегі `status` өрістеріне сәйкестендірілген:
+- **Жасыл (`#28a745`)** — `approved` / «Қауіпсіз» (Safe)
+- **Қызыл (`#dc3545`)** — `rejected` / «Фишингтік» (Phishing)
+- **Сары (`#ffc107`)** — `pending` / «Тексерілуде» (Checking)
+- **Көк/Сұр (`#007bff` / `#6c757d`)** — Негізгі интерфейс элементтері мен фон.

@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="05-Requests-List" id="scr-05">
+    <mxGraphModel dx="1100" dy="750" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="750" height="500" as="geometry" />
+        </mxCell>
+        <mxCell id="nav" value="← Басты бетке қайту   |   Экран 05: Тексерілген URL-сілтемелер тізімі (13-апта INSERT деректері | Талап: Т4, Т5)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#007bff;fontColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="750" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="t_hdr" value="ID  |  Тексерілген URL (original_url)                          |  Қауіп %  |  Статус (status)     |  Күні" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#343a40;fontColor=#ffffff;fontStyle=1;align=left;spacingLeft=10;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="65" y="110" width="700" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="r1_txt" value="1   |  https://egov.kz/cms/ru                                   |  2.1%     |                            |  2026-11-20" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#dee2e6;align=left;spacingLeft=10;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="65" y="145" width="700" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="st1" value="approved (Қауіпсіз)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#28a745;fontColor=#ffffff;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="485" y="155" width="130" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="r2_txt" value="2   |  http://kaspi-kz-bonus-verify.xyz/login             |  96.8%    |                            |  2026-11-21" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#dee2e6;align=left;spacingLeft=10;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="65" y="190" width="700" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="st2" value="rejected (Фишингтік)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dc3545;fontColor=#ffffff;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="485" y="200" width="130" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="r3_txt" value="3   |  https://aues.edu.kz/student-portal                  |  1.4%     |                            |  2026-11-22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#dee2e6;align=left;spacingLeft=10;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="65" y="235" width="700" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="st3" value="approved (Қауіпсіз)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#28a745;fontColor=#ffffff;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="485" y="245" width="130" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="r4_txt" value="4   |  http://halyk-bank-secure-update.net                |  89.5%    |                            |  2026-11-23" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#dee2e6;align=left;spacingLeft=10;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="65" y="280" width="700" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="st4" value="rejected (Фишингтік)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dc3545;fontColor=#ffffff;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="485" y="290" width="130" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="r5_txt" value="5   |  https://promo-delivery-kz24.top/track             |  54.0%    |                            |  2026-11-24" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#dee2e6;align=left;spacingLeft=10;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="65" y="325" width="700" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="st5" value="pending (Тексерілуде)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffc107;fontColor=#212529;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="485" y="335" width="130" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="btn_new" value="+ Жаңа URL тексеру" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#28a745;fontColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="65" y="405" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="btn_prof" value="Профиль және аналитикаға өту →" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#007bff;fontColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="515" y="405" width="250" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

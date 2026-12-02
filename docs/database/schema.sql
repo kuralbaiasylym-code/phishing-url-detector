@@ -1,35 +1,33 @@
--- Деректер базасының схемасы (Макеттер мен талаптарға сай)
+-- Phishing URL Detector — Деректер базасының схемасы (13 және 14 аптаға сай)
+
+CREATE TABLE IF NOT EXISTS users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    password_hash VARCHAR(255) NOT NULL,
+    role VARCHAR(20) DEFAULT 'user', -- user немесе admin
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
 
 CREATE TABLE IF NOT EXISTS url_checks (
     id INT AUTO_INCREMENT PRIMARY KEY,
-    iin VARCHAR(12) NOT NULL,
-    url_text VARCHAR(255) NOT NULL,
-    source_type VARCHAR(50),
-    check_date DATETIME DEFAULT CURRENT_TIMESTAMP,
-    notes TEXT
-);
-
-CREATE TABLE IF NOT EXISTS detection_results (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    check_id INT,
+    user_id INT NOT NULL,
+    original_url TEXT NOT NULL,
+    source_type VARCHAR(50) DEFAULT 'Web URL',
     risk_score DECIMAL(5,2),
-    verdict VARCHAR(50), -- phishing немесе legitimate
-    FOREIGN KEY (check_id) REFERENCES url_checks(id) ON DELETE CASCADE
+    status VARCHAR(20) DEFAULT 'pending', -- approved (қауіпсіз), rejected (фишинг), pending (тексерілуде)
+    checked_at DATE DEFAULT (CURRENT_DATE),
+    notes VARCHAR(255),
+    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 );
 
-CREATE TABLE IF NOT EXISTS blacklist (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    url VARCHAR(255) NOT NULL,
-    risk_score DECIMAL(5,2),
-    added_date DATETIME DEFAULT CURRENT_TIMESTAMP
-);
+-- 13-апта мен 14-апта экрандарына (05-ші тізім) арналған нақты INSERT деректері
+INSERT INTO users (id, full_name, email, password_hash, role) VALUES 
+(1, 'Асылым Құралбай', 'asylym@aues.kz', 'hashed_pass_123', 'admin');
 
--- Нақты мысалдар (INSERT) - фишингтік сілтемелер
-INSERT INTO url_checks (iin, url_text, source_type, check_date, notes) 
-VALUES ('190540012345', 'paypa1-secure-login.xyz', 'Browser Extension', NOW(), 'Шүбәлі төлем сілтемесі анықталды');
-
-INSERT INTO detection_results (check_id, risk_score, verdict) 
-VALUES (1, 95.50, 'phishing');
-
-INSERT INTO blacklist (url, risk_score) 
-VALUES ('paypa1-secure-login.xyz', 98.00);
+INSERT INTO url_checks (id, user_id, original_url, source_type, risk_score, status, checked_at, notes) VALUES
+(1, 1, 'https://egov.kz/cms/ru', 'Web URL', 2.10, 'approved', '2026-11-20', 'Ресми мемлекеттік сайт'),
+(2, 1, 'http://kaspi-kz-bonus-verify.xyz/login', 'SMS', 96.80, 'rejected', '2026-11-21', 'Жалған банк бонустары'),
+(3, 1, 'https://aues.edu.kz/student-portal', 'Web URL', 1.40, 'approved', '2026-11-22', 'Университет порталы'),
+(4, 1, 'http://halyk-bank-secure-update.net', 'Email', 89.50, 'rejected', '2026-11-23', 'Фишингтік сілтеме'),
+(5, 1, 'https://promo-delivery-kz24.top/track', 'Web URL', 54.00, 'pending', '2026-11-24', 'Шүбәлі жеткізу сервисі');

@@ -1,39 +1,24 @@
-<mxfile host="app.diagrams.net">
-  <diagram name="01-Login" id="scr-01">
-    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+<mxfile host="app.diagrams.net" modified="2026-12-03T23:06:00.000Z" agent="Mozilla/5.0" version="24.0.0" type="device">
+  <diagram id="s01_id" name="01-Login">
+    <mxGraphModel dx="1100" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="650" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="frame" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="120" y="60" width="580" height="460" as="geometry" />
-        </mxCell>
-        <mxCell id="hdr" value="Phishing URL Detector — Жүйеге кіру (Экран 01 | Талап: Т1, Т5 | Кесте: users)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#007bff;fontColor=#ffffff;fontStyle=1;fontSize=13;" vertex="1" parent="1">
-          <mxGeometry x="120" y="60" width="580" height="45" as="geometry" />
-        </mxCell>
-        <mxCell id="card" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1">
-          <mxGeometry x="230" y="140" width="360" height="320" as="geometry" />
-        </mxCell>
-        <mxCell id="title" value="Авторизация (users кестесі)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=15;" vertex="1" parent="1">
-          <mxGeometry x="260" y="155" width="300" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="lbl1" value="Электрондық пошта (users.email - VARCHAR NOT NULL):" style="text;html=1;align=left;fontSize=11;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="260" y="195" width="310" height="20" as="geometry" />
-        </mxCell>
-        <mxCell id="inp1" value="asylym@aues.kz" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c757d;align=left;spacingLeft=10;" vertex="1" parent="1">
-          <mxGeometry x="260" y="218" width="300" height="35" as="geometry" />
-        </mxCell>
-        <mxCell id="lbl2" value="Құпиясөз (users.password_hash - VARCHAR NOT NULL):" style="text;html=1;align=left;fontSize=11;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="260" y="265" width="310" height="20" as="geometry" />
-        </mxCell>
-        <mxCell id="inp2" value="••••••••••••" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c757d;align=left;spacingLeft=10;" vertex="1" parent="1">
-          <mxGeometry x="260" y="288" width="300" height="35" as="geometry" />
-        </mxCell>
-        <mxCell id="btn_login" value="Кіру (Басты бетке өту →)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#007bff;fontColor=#ffffff;fontStyle=1;fontSize=13;" vertex="1" parent="1">
-          <mxGeometry x="260" y="345" width="300" height="40" as="geometry" />
-        </mxCell>
-        <mxCell id="btn_guest" value="← Қонақ ретінде басты бетке қайту" style="text;html=1;align=center;fontColor=#007bff;fontStyle=4;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="260" y="400" width="300" height="25" as="geometry" />
-        </mxCell>
+        
+  <mxCell id="bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#6c757d;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="60" y="30" width="880" height="580" as="geometry" /></mxCell>
+  <mxCell id="hdr" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#007bff;strokeColor=#0056b3;" vertex="1" parent="1"><mxGeometry x="60" y="30" width="880" height="55" as="geometry" /></mxCell>
+  <mxCell id="back_btn" value="← Басты бетке қайту" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0056b3;fontColor=#ffffff;strokeColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1"><mxGeometry x="75" y="40" width="165" height="35" as="geometry" /></mxCell>
+  <mxCell id="scr_title" value="Экран 01: Кіру (users кестесі | Талап: Т1)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ffffff;fontSize=14;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="260" y="40" width="660" height="35" as="geometry" /></mxCell>
+  
+  <mxCell id="card" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#dee2e6;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="280" y="140" width="440" height="360" as="geometry" /></mxCell>
+  <mxCell id="h1" value="Жүйеге кіру (users кестесі)" style="text;html=1;align=center;fontSize=16;fontStyle=1;fontColor=#212529;" vertex="1" parent="1"><mxGeometry x="300" y="160" width="400" height="30" as="geometry" /></mxCell>
+  <mxCell id="lbl_e" value="Email (users.email):" style="text;html=1;align=left;fontStyle=1;fontColor=#212529;" vertex="1" parent="1"><mxGeometry x="320" y="210" width="360" height="25" as="geometry" /></mxCell>
+  <mxCell id="inp_e" value="asylym@aues.kz" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=10;fillColor=#f8f9fa;strokeColor=#ced4da;" vertex="1" parent="1"><mxGeometry x="320" y="235" width="360" height="40" as="geometry" /></mxCell>
+  <mxCell id="lbl_p" value="Құпиясөз (users.password_hash):" style="text;html=1;align=left;fontStyle=1;fontColor=#212529;" vertex="1" parent="1"><mxGeometry x="320" y="295" width="360" height="25" as="geometry" /></mxCell>
+  <mxCell id="inp_p" value="••••••••••••" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=10;fillColor=#f8f9fa;strokeColor=#ced4da;" vertex="1" parent="1"><mxGeometry x="320" y="320" width="360" height="40" as="geometry" /></mxCell>
+  <mxCell id="btn_l" value="Кіру (Login)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#007bff;fontColor=#ffffff;fontStyle=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="320" y="395" width="360" height="45" as="geometry" /></mxCell>
+
+
       </root>
     </mxGraphModel>
   </diagram>
